@@ -16,6 +16,7 @@ public class Dealership {
         this.inventory = new ArrayList<>();
     }
 
+
     public List<Vehicle> getVehiclesByPrice(double minPrice, double maxPrice) {
         return null;
     }
@@ -52,7 +53,7 @@ public class Dealership {
         inventory.remove(vehicle);
     }
 
-    //Getters
+    //Getters and Setters
 
     public String getName() {
         return name;
@@ -64,5 +65,17 @@ public class Dealership {
 
     public String getPhone() {
         return phone;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
     }
 }

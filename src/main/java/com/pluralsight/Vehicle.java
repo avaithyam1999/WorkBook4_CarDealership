@@ -5,22 +5,23 @@ public class Vehicle {
     private int year;
     private String make;
     private String model;
-    private String vehicleType;
+    private String type;
     private String color;
     private int odometer;
     private double price;
 
-    public Vehicle(int vin, int year, String make, String model, String vehicleType, String color, int odometer, double price) {
+    public Vehicle(int vin, int year, String make, String model, String type, String color, int odometer, double price) {
         this.vin = vin;
         this.year = year;
         this.make = make;
         this.model = model;
-        this.vehicleType = vehicleType;
+        this.type = type;
         this.color = color;
         this.odometer = odometer;
         this.price = price;
     }
 
+    //Getters
     public int getVin() {
         return vin;
     }
@@ -37,8 +38,8 @@ public class Vehicle {
         return model;
     }
 
-    public String getVehicleType() {
-        return vehicleType;
+    public String getType() {
+        return type;
     }
 
     public String getColor() {
@@ -53,6 +54,39 @@ public class Vehicle {
         return price;
     }
 
+    //Setters
+    public void setVin(int vin) {
+        this.vin = vin;
+    }
+
+    public void setYear(int year) {
+        this.year = year;
+    }
+
+    public void setMake(String make) {
+        this.make = make;
+    }
+
+    public void setModel(String model) {
+        this.model = model;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
+
+    public void setColor(String color) {
+        this.color = color;
+    }
+
+    public void setOdometer(int odometer) {
+        this.odometer = odometer;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
     @Override
     public String toString() {
         String.format("""
@@ -65,6 +99,6 @@ public class Vehicle {
                 Color: %s
                 Odometer: %,d miles
                 Price: $%,.2f
-                """, vin, year, make, model, vehicleType, color, odometer, price);
+                """, vin, year, make, model, type, color, odometer, price);
     }
 }
