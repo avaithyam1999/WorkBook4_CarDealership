@@ -19,7 +19,6 @@ public class DealershipFileManager {
                 while ((line = buffReader.readLine()) != null) {
                     Vehicle vehicle = splitCSVtoGetVehicle(line);
                     dealership.addVehicle(vehicle);
-
                 }
             }
         } catch (IOException e) {
@@ -28,9 +27,9 @@ public class DealershipFileManager {
         return dealership;
     }
 
-    public void saveDealership(Dealership dealership) {
-        //
-    }
+//    public void saveDealership(Dealership dealership) {
+//
+//    }
 
     private static Dealership splitCSVtoGetDealership(String firstLine) {
         String[] infoSplitUp = firstLine.split("\\|");
