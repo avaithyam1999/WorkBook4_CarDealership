@@ -36,28 +36,28 @@ public class UserInterface {
                         getByPriceRange();
                     }
                     case 2 -> {
-                        getByMakeModel();
+//                        getByMakeModel();
                     }
                     case 3 -> {
-                        getByYearRange();
+//                        getByYearRange();
                     }
                     case 4 -> {
-                        getByColor();
+//                        getByColor();
                     }
                     case 5 -> {
-                        getByMileageRange();
+//                        getByMileageRange();
                     }
                     case 6 -> {
-                        getByType();
+//                        getByType();
                     }
                     case 7 -> {
                         ListAllVehiclesInInventory();
                     }
                     case 8 -> {
-                        addVehicle();
+//                        addVehicle();
                     }
                     case 9 -> {
-                        removeVehicle();
+//                        removeVehicle();
                     }
                 }
             } catch (Exception e) {
@@ -79,6 +79,12 @@ public class UserInterface {
         }
         return null;
     }
+
+    private Vehicle getByPriceRange() {
+        List<Vehicle> vehicles = dealership.getAllVehicles();
+        return (Vehicle) vehicles;
+    }
+
     private void chewsdayInnit() {
         DealershipFileManager fileManager = new DealershipFileManager();
         this.dealership = fileManager.getDealership();

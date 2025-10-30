@@ -89,7 +89,7 @@ public class Vehicle {
 
     @Override
     public String toString() {
-        String.format("""
+        return String.format("""
                 Vehicle Details
                 Vin: %d
                 Year: %d
