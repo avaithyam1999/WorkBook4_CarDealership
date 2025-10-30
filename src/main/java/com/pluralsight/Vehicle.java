@@ -97,7 +97,7 @@ public class Vehicle {
                 Model: %s
                 Type: %s
                 Color: %s
-                Odometer: %,d miles
+                Odometer: %d miles
                 Price: $%,.2f
                 """, vin, year, make, model, type, color, odometer, price);
     }
