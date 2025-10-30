@@ -60,24 +60,24 @@ public class UserInterface {
 //                        removeVehicle();
                     }
                 }
-            } catch (Exception e) {
+            } catch (NumberFormatException e) {
                 System.out.println("Enter a valid number dummy...embarrassing");
             }
         }
     }
 
-    private Vehicle ListAllVehiclesInInventory() {
+    private void ListAllVehiclesInInventory() {
         List<Vehicle> vehicles = dealership.getAllVehicles();
 
-        if (vehicles != null) {
+        if (vehicles != null && !vehicles.isEmpty()) {
+            System.out.printf("%d vehicles found!\n", vehicles.size());
             for (Vehicle vehicle : vehicles) {
-                return vehicle;
+                System.out.println(vehicle + "\n");
             }
             System.out.println();
         } else {
             System.out.println("No vehicles found in your Inventory. Check the security cams");
         }
-        return null;
     }
 
     private Vehicle getByPriceRange() {

@@ -42,7 +42,7 @@ public class Dealership {
     }
 
     public List<Vehicle> getAllVehicles() {
-        return null;
+        return inventory;
     }
 
     public void addVehicle(Vehicle vehicle) {
