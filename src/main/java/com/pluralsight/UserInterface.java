@@ -59,6 +59,10 @@ public class UserInterface {
                     case 9 -> {
 //                        removeVehicle();
                     }
+                    case 10 -> {
+                        System.out.println("Thanks for using the Dealership program. Goodbye.");
+                        mainRunning = false;
+                    }
                 }
             } catch (NumberFormatException e) {
                 System.out.println("Enter a valid number dummy...embarrassing");
